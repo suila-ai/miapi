@@ -1,7 +1,7 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "version": "2026.11.0",
+    "version": "2026.11.1",
     "title": "Misskey API"
   },
   "externalDocs": {
@@ -40588,6 +40588,15 @@
                         "message": "Cannot upload the file because it is an unallowed file type.",
                         "code": "UNALLOWED_FILE_TYPE",
                         "id": "4becd248-7f2c-48c4-a9f0-75edc4f9a1ea"
+                      }
+                    }
+                  },
+                  "NO_SUCH_FOLDER": {
+                    "value": {
+                      "error": {
+                        "message": "No such folder.",
+                        "code": "NO_SUCH_FOLDER",
+                        "id": "b9adda75-abe9-4c6d-bf12-b5575833960d"
                       }
                     }
                   },
