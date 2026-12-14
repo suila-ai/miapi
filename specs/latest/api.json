@@ -1,7 +1,7 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "version": "2026.11.1",
+    "version": "2026.12.0",
     "title": "Misskey API"
   },
   "externalDocs": {
@@ -27226,6 +27226,8 @@
                   },
                   "pinnedNoteIds": {
                     "type": "array",
+                    "maxItems": 50,
+                    "uniqueItems": true,
                     "items": {
                       "type": "string",
                       "format": "misskey:id"
@@ -62722,10 +62724,12 @@
                       "type": "object",
                       "properties": {
                         "name": {
-                          "type": "string"
+                          "type": "string",
+                          "maxLength": 256
                         },
                         "value": {
-                          "type": "string"
+                          "type": "string",
+                          "maxLength": 1500
                         }
                       },
                       "required": [
@@ -75404,6 +75408,7 @@
                   },
                   "content": {
                     "type": "array",
+                    "maxItems": 1024,
                     "items": {
                       "type": "object",
                       "additionalProperties": true
@@ -75488,6 +75493,24 @@
                         "message": "Specified name already exists.",
                         "code": "NAME_ALREADY_EXISTS",
                         "id": "4650348e-301c-499a-83c9-6aa988c66bc1"
+                      }
+                    }
+                  },
+                  "TOO_MANY_BLOCKS": {
+                    "value": {
+                      "error": {
+                        "message": "The page has too many blocks or they are nested too deeply.",
+                        "code": "TOO_MANY_BLOCKS",
+                        "id": "882bec8b-adc7-4e73-898e-ece40be6a00a"
+                      }
+                    }
+                  },
+                  "INVALID_CONTENT": {
+                    "value": {
+                      "error": {
+                        "message": "The page content is invalid.",
+                        "code": "INVALID_CONTENT",
+                        "id": "eb2230d1-2f65-4bdf-9c18-c40b9ede4216"
                       }
                     }
                   },
@@ -76563,6 +76586,24 @@
                         "message": "Specified name already exists.",
                         "code": "NAME_ALREADY_EXISTS",
                         "id": "2298a392-d4a1-44c5-9ebb-ac1aeaa5a9ab"
+                      }
+                    }
+                  },
+                  "TOO_MANY_BLOCKS": {
+                    "value": {
+                      "error": {
+                        "message": "The page has too many blocks or they are nested too deeply.",
+                        "code": "TOO_MANY_BLOCKS",
+                        "id": "c39ec121-38e1-4eb2-be34-f706224df4df"
+                      }
+                    }
+                  },
+                  "INVALID_CONTENT": {
+                    "value": {
+                      "error": {
+                        "message": "The page content is invalid.",
+                        "code": "INVALID_CONTENT",
+                        "id": "bf44daaf-4105-438e-868c-7ad10d1ae6ac"
                       }
                     }
                   },

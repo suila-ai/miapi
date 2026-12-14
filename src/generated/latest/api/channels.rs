@@ -1476,6 +1476,7 @@ pub mod update {
             with = "crate::serde_helpers::double_option"
         )]
         pub is_archived: ::std::option::Option<::std::option::Option<bool>>,
+        #[doc = "要素数は 50 以下。要素は重複させない。"]
         #[serde(
             rename = "pinnedNoteIds",
             default,
@@ -1604,6 +1605,7 @@ pub mod update {
             self.is_archived = ::std::option::Option::Some(::std::option::Option::None);
             self
         }
+        #[doc = "要素数は 50 以下。要素は重複させない。"]
         pub fn pinned_note_ids(
             self,
             value: impl ::std::convert::Into<::std::vec::Vec<::std::string::String>>,

@@ -5290,7 +5290,9 @@ pub mod update {
     }
     #[derive(Debug, Clone, PartialEq, Default, serde :: Serialize, serde :: Deserialize)]
     pub struct RequestFieldsItem {
+        #[doc = "文字数は 256 以下。"]
         pub name: ::std::string::String,
+        #[doc = "文字数は 1500 以下。"]
         pub value: ::std::string::String,
     }
     #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
