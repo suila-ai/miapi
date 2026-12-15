@@ -65,6 +65,7 @@ pub mod create {
             with = "crate::serde_helpers::double_option"
         )]
         pub summary: ::std::option::Option<::std::option::Option<::std::string::String>>,
+        #[doc = "要素数は 1024 以下。"]
         pub content: ::std::vec::Vec<::serde_json::Map<::std::string::String, ::serde_json::Value>>,
         pub variables:
             ::std::vec::Vec<::serde_json::Map<::std::string::String, ::serde_json::Value>>,
@@ -264,6 +265,7 @@ pub mod create {
                 _state: ::std::marker::PhantomData,
             }
         }
+        #[doc = "要素数は 1024 以下。"]
         pub fn content(
             self,
             value: impl ::std::convert::Into<
