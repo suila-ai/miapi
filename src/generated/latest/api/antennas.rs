@@ -72,9 +72,12 @@ pub mod create {
             with = "crate::serde_helpers::double_option"
         )]
         pub user_list_id: ::std::option::Option<::std::option::Option<::std::string::String>>,
+        #[doc = "要素数は 100 以下。各要素の要素数は 16 以下。各要素の各要素の文字数は 128 以下。"]
         pub keywords: ::std::vec::Vec<::std::vec::Vec<::std::string::String>>,
+        #[doc = "要素数は 100 以下。各要素の要素数は 16 以下。各要素の各要素の文字数は 128 以下。"]
         #[serde(rename = "excludeKeywords")]
         pub exclude_keywords: ::std::vec::Vec<::std::vec::Vec<::std::string::String>>,
+        #[doc = "要素数は 1000 以下。各要素の文字数は 1024 以下。"]
         pub users: ::std::vec::Vec<::std::string::String>,
         #[serde(rename = "caseSensitive")]
         pub case_sensitive: bool,
@@ -254,6 +257,7 @@ pub mod create {
                 _state: ::std::marker::PhantomData,
             }
         }
+        #[doc = "要素数は 100 以下。各要素の要素数は 16 以下。各要素の各要素の文字数は 128 以下。"]
         pub fn keywords(
             self,
             value: impl ::std::convert::Into<::std::vec::Vec<::std::vec::Vec<::std::string::String>>>,
@@ -275,6 +279,7 @@ pub mod create {
                 _state: ::std::marker::PhantomData,
             }
         }
+        #[doc = "要素数は 100 以下。各要素の要素数は 16 以下。各要素の各要素の文字数は 128 以下。"]
         pub fn exclude_keywords(
             self,
             value: impl ::std::convert::Into<::std::vec::Vec<::std::vec::Vec<::std::string::String>>>,
@@ -296,6 +301,7 @@ pub mod create {
                 _state: ::std::marker::PhantomData,
             }
         }
+        #[doc = "要素数は 1000 以下。各要素の文字数は 1024 以下。"]
         pub fn users(
             self,
             value: impl ::std::convert::Into<::std::vec::Vec<::std::string::String>>,
@@ -856,9 +862,11 @@ pub mod update {
             with = "crate::serde_helpers::double_option"
         )]
         pub user_list_id: ::std::option::Option<::std::option::Option<::std::string::String>>,
+        #[doc = "要素数は 100 以下。各要素の要素数は 16 以下。各要素の各要素の文字数は 128 以下。"]
         #[serde(default, skip_serializing_if = "Option::is_none")]
         pub keywords:
             ::std::option::Option<::std::vec::Vec<::std::vec::Vec<::std::string::String>>>,
+        #[doc = "要素数は 100 以下。各要素の要素数は 16 以下。各要素の各要素の文字数は 128 以下。"]
         #[serde(
             rename = "excludeKeywords",
             default,
@@ -866,6 +874,7 @@ pub mod update {
         )]
         pub exclude_keywords:
             ::std::option::Option<::std::vec::Vec<::std::vec::Vec<::std::string::String>>>,
+        #[doc = "要素数は 1000 以下。各要素の文字数は 1024 以下。"]
         #[serde(default, skip_serializing_if = "Option::is_none")]
         pub users: ::std::option::Option<::std::vec::Vec<::std::string::String>>,
         #[serde(
@@ -988,6 +997,7 @@ pub mod update {
             self.user_list_id = ::std::option::Option::Some(::std::option::Option::None);
             self
         }
+        #[doc = "要素数は 100 以下。各要素の要素数は 16 以下。各要素の各要素の文字数は 128 以下。"]
         pub fn keywords(
             self,
             value: impl ::std::convert::Into<::std::vec::Vec<::std::vec::Vec<::std::string::String>>>,
@@ -1004,6 +1014,7 @@ pub mod update {
             self.keywords = value.map(|value| value.into());
             self
         }
+        #[doc = "要素数は 100 以下。各要素の要素数は 16 以下。各要素の各要素の文字数は 128 以下。"]
         pub fn exclude_keywords(
             self,
             value: impl ::std::convert::Into<::std::vec::Vec<::std::vec::Vec<::std::string::String>>>,
@@ -1020,6 +1031,7 @@ pub mod update {
             self.exclude_keywords = value.map(|value| value.into());
             self
         }
+        #[doc = "要素数は 1000 以下。各要素の文字数は 1024 以下。"]
         pub fn users(
             self,
             value: impl ::std::convert::Into<::std::vec::Vec<::std::string::String>>,

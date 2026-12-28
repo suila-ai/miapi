@@ -1261,7 +1261,7 @@ pub mod drafts {
             pub created_draft: crate::generated::latest::types::NoteDraft,
         }
         #[doc = "`notes/drafts/create`"]
-        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:account*"]
+        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:notes*"]
         #[derive(Debug, Clone, PartialEq, Default, serde :: Serialize, serde :: Deserialize)]
         pub struct Request {
             #[doc = "省略時は `\"public\"`。"]
@@ -1359,7 +1359,7 @@ pub mod drafts {
             }
         }
         #[doc = "`notes/drafts/create` のビルダー。"]
-        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:account*"]
+        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:notes*"]
         #[must_use = "builders do nothing unless you `.await` them"]
         pub struct Call<'a> {
             client: &'a crate::generated::latest::Client,
@@ -1657,7 +1657,7 @@ pub mod drafts {
     #[doc = "`notes/drafts/delete`"]
     pub mod delete {
         #[doc = "`notes/drafts/delete`"]
-        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:account*"]
+        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:notes*"]
         #[derive(Debug, Clone, PartialEq, Default, serde :: Serialize, serde :: Deserialize)]
         pub struct Request {
             #[serde(rename = "draftId")]
@@ -1672,7 +1672,7 @@ pub mod drafts {
         }
         pub type Response = ();
         #[doc = "`notes/drafts/delete` のビルダー。"]
-        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:account*"]
+        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:notes*"]
         #[doc = "必須パラメータ（型状態のスロットの順）: `draft_id`。すべて設定すると、呼び出しを await できる。"]
         #[must_use = "builders do nothing unless you `.await` them"]
         pub struct Call<'a, S = (crate::builder::Unset,)> {
@@ -1921,7 +1921,7 @@ pub mod drafts {
             pub updated_draft: crate::generated::latest::types::NoteDraft,
         }
         #[doc = "`notes/drafts/update`"]
-        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:account*"]
+        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:notes*"]
         #[derive(Debug, Clone, PartialEq, Default, serde :: Serialize, serde :: Deserialize)]
         pub struct Request {
             #[serde(rename = "draftId")]
@@ -2018,7 +2018,7 @@ pub mod drafts {
             }
         }
         #[doc = "`notes/drafts/update` のビルダー。"]
-        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:account*"]
+        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:notes*"]
         #[doc = "必須パラメータ（型状態のスロットの順）: `draft_id`。すべて設定すると、呼び出しを await できる。"]
         #[must_use = "builders do nothing unless you `.await` them"]
         pub struct Call<'a, S = (crate::builder::Unset,)> {

@@ -12,7 +12,6 @@ pub mod charts;
 pub mod chat;
 pub mod clips;
 pub mod drive;
-pub mod email_address;
 pub mod emoji;
 pub mod emojis;
 pub mod endpoint;
@@ -107,10 +106,6 @@ impl super::Client {
     #[doc = "`drive` と、`drive/` 以下のエンドポイント"]
     pub fn drive(&self) -> drive::Call<'_> {
         drive::Call::new(self)
-    }
-    #[doc = "`email-address/` 以下のエンドポイント"]
-    pub fn email_address(&self) -> email_address::Call<'_> {
-        email_address::Call::new(self)
     }
     #[doc = "`emoji`"]
     pub fn emoji(&self) -> emoji::Call<'_> {
