@@ -140,6 +140,7 @@ impl<V> Client<V> {
             } => {
                 let mut form = reqwest::multipart::Form::new();
                 if let Some(token) = &self.token {
+                    // 2026.12.1 以降のサーバは、`file` より後に届いた `i` を認証に使わない。
                     form = form.text("i", token.clone());
                 }
                 for (key, value) in fields {
