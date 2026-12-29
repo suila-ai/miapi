@@ -289,6 +289,10 @@ async fn multipart_sends_token_fields_and_file() {
     let body =
         String::from_utf8(server.received_requests().await.unwrap()[0].body.clone()).unwrap();
     assert!(
+        body.find("name=\"i\"").unwrap() < body.find("name=\"file\"").unwrap(),
+        "i が file より後に送られた: {body}"
+    );
+    assert!(
         !body.contains("folderId"),
         "null のフィールドが送られた: {body}"
     );
