@@ -90,7 +90,7 @@ pub mod create {
             with = "crate::serde_helpers::double_option"
         )]
         pub banner_id: ::std::option::Option<::std::option::Option<::std::string::String>>,
-        #[doc = "文字数は 1 以上 16 以下。"]
+        #[doc = "文字数は 1 以上 16 以下。形式は正規表現 `^#(?:[0-9a-fA-F]{3}){1,2}$` に合うもの。"]
         #[serde(default, skip_serializing_if = "Option::is_none")]
         pub color: ::std::option::Option<::std::string::String>,
         #[serde(
@@ -178,7 +178,7 @@ pub mod create {
             self.banner_id = ::std::option::Option::Some(::std::option::Option::None);
             self
         }
-        #[doc = "文字数は 1 以上 16 以下。"]
+        #[doc = "文字数は 1 以上 16 以下。形式は正規表現 `^#(?:[0-9a-fA-F]{3}){1,2}$` に合うもの。"]
         pub fn color(self, value: impl ::std::convert::Into<::std::string::String>) -> Self {
             self.maybe_color(::std::option::Option::Some(value))
         }
@@ -1483,7 +1483,7 @@ pub mod update {
             skip_serializing_if = "Option::is_none"
         )]
         pub pinned_note_ids: ::std::option::Option<::std::vec::Vec<::std::string::String>>,
-        #[doc = "文字数は 1 以上 16 以下。"]
+        #[doc = "文字数は 1 以上 16 以下。形式は正規表現 `^#(?:[0-9a-fA-F]{3}){1,2}$` に合うもの。"]
         #[serde(default, skip_serializing_if = "Option::is_none")]
         pub color: ::std::option::Option<::std::string::String>,
         #[serde(
@@ -1622,7 +1622,7 @@ pub mod update {
             self.pinned_note_ids = value.map(|value| value.into());
             self
         }
-        #[doc = "文字数は 1 以上 16 以下。"]
+        #[doc = "文字数は 1 以上 16 以下。形式は正規表現 `^#(?:[0-9a-fA-F]{3}){1,2}$` に合うもの。"]
         pub fn color(self, value: impl ::std::convert::Into<::std::string::String>) -> Self {
             self.maybe_color(::std::option::Option::Some(value))
         }

@@ -580,8 +580,7 @@ pub enum MeDetailedOnlyNotificationRecieveConfigScheduledNotePostedObjectType {
 pub struct MeDetailedOnlyNotificationRecieveConfigScheduledNotePostedObject { pub r#type : crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigScheduledNotePostedObjectType , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 #[serde(untagged)]
-pub enum MeDetailedOnlyNotificationRecieveConfigScheduledNotePosted {
-    List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigScheduledNotePostedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigScheduledNotePostedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
+pub enum MeDetailedOnlyNotificationRecieveConfigScheduledNotePosted { List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigScheduledNotePostedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigScheduledNotePostedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 pub enum MeDetailedOnlyNotificationRecieveConfigScheduledNotePostFailedListType {
     #[serde(rename = "list")]
@@ -608,8 +607,7 @@ pub enum MeDetailedOnlyNotificationRecieveConfigScheduledNotePostFailedObjectTyp
 pub struct MeDetailedOnlyNotificationRecieveConfigScheduledNotePostFailedObject { pub r#type : crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigScheduledNotePostFailedObjectType , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 #[serde(untagged)]
-pub enum MeDetailedOnlyNotificationRecieveConfigScheduledNotePostFailed {
-    List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigScheduledNotePostFailedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigScheduledNotePostFailedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
+pub enum MeDetailedOnlyNotificationRecieveConfigScheduledNotePostFailed { List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigScheduledNotePostFailedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigScheduledNotePostFailedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 pub enum MeDetailedOnlyNotificationRecieveConfigReceiveFollowRequestListType {
     #[serde(rename = "list")]
@@ -636,8 +634,7 @@ pub enum MeDetailedOnlyNotificationRecieveConfigReceiveFollowRequestObjectType {
 pub struct MeDetailedOnlyNotificationRecieveConfigReceiveFollowRequestObject { pub r#type : crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigReceiveFollowRequestObjectType , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 #[serde(untagged)]
-pub enum MeDetailedOnlyNotificationRecieveConfigReceiveFollowRequest {
-    List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigReceiveFollowRequestList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigReceiveFollowRequestObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
+pub enum MeDetailedOnlyNotificationRecieveConfigReceiveFollowRequest { List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigReceiveFollowRequestList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigReceiveFollowRequestObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 pub enum MeDetailedOnlyNotificationRecieveConfigFollowRequestAcceptedListType {
     #[serde(rename = "list")]
@@ -664,8 +661,7 @@ pub enum MeDetailedOnlyNotificationRecieveConfigFollowRequestAcceptedObjectType 
 pub struct MeDetailedOnlyNotificationRecieveConfigFollowRequestAcceptedObject { pub r#type : crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigFollowRequestAcceptedObjectType , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 #[serde(untagged)]
-pub enum MeDetailedOnlyNotificationRecieveConfigFollowRequestAccepted {
-    List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigFollowRequestAcceptedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigFollowRequestAcceptedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
+pub enum MeDetailedOnlyNotificationRecieveConfigFollowRequestAccepted { List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigFollowRequestAcceptedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigFollowRequestAcceptedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 pub enum MeDetailedOnlyNotificationRecieveConfigRoleAssignedListType {
     #[serde(rename = "list")]
@@ -692,8 +688,7 @@ pub enum MeDetailedOnlyNotificationRecieveConfigRoleAssignedObjectType {
 pub struct MeDetailedOnlyNotificationRecieveConfigRoleAssignedObject { pub r#type : crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigRoleAssignedObjectType , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 #[serde(untagged)]
-pub enum MeDetailedOnlyNotificationRecieveConfigRoleAssigned {
-    List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigRoleAssignedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigRoleAssignedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
+pub enum MeDetailedOnlyNotificationRecieveConfigRoleAssigned { List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigRoleAssignedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigRoleAssignedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 pub enum MeDetailedOnlyNotificationRecieveConfigChatRoomInvitationReceivedListType {
     #[serde(rename = "list")]
@@ -720,8 +715,7 @@ pub enum MeDetailedOnlyNotificationRecieveConfigChatRoomInvitationReceivedObject
 pub struct MeDetailedOnlyNotificationRecieveConfigChatRoomInvitationReceivedObject { pub r#type : crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigChatRoomInvitationReceivedObjectType , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 #[serde(untagged)]
-pub enum MeDetailedOnlyNotificationRecieveConfigChatRoomInvitationReceived {
-    List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigChatRoomInvitationReceivedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigChatRoomInvitationReceivedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
+pub enum MeDetailedOnlyNotificationRecieveConfigChatRoomInvitationReceived { List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigChatRoomInvitationReceivedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigChatRoomInvitationReceivedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 pub enum MeDetailedOnlyNotificationRecieveConfigAchievementEarnedListType {
     #[serde(rename = "list")]
@@ -748,8 +742,7 @@ pub enum MeDetailedOnlyNotificationRecieveConfigAchievementEarnedObjectType {
 pub struct MeDetailedOnlyNotificationRecieveConfigAchievementEarnedObject { pub r#type : crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigAchievementEarnedObjectType , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 #[serde(untagged)]
-pub enum MeDetailedOnlyNotificationRecieveConfigAchievementEarned {
-    List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigAchievementEarnedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigAchievementEarnedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
+pub enum MeDetailedOnlyNotificationRecieveConfigAchievementEarned { List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigAchievementEarnedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigAchievementEarnedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 pub enum MeDetailedOnlyNotificationRecieveConfigAppListType {
     #[serde(rename = "list")]
@@ -896,8 +889,7 @@ pub enum MeDetailedOnlyNotificationRecieveConfigCreateTokenObjectType {
 pub struct MeDetailedOnlyNotificationRecieveConfigCreateTokenObject { pub r#type : crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigCreateTokenObjectType , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 #[serde(untagged)]
-pub enum MeDetailedOnlyNotificationRecieveConfigCreateToken {
-    List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigCreateTokenList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigCreateTokenObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
+pub enum MeDetailedOnlyNotificationRecieveConfigCreateToken { List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigCreateTokenList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigCreateTokenObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 pub enum MeDetailedOnlyNotificationRecieveConfigExportCompletedListType {
     #[serde(rename = "list")]
@@ -924,8 +916,7 @@ pub enum MeDetailedOnlyNotificationRecieveConfigExportCompletedObjectType {
 pub struct MeDetailedOnlyNotificationRecieveConfigExportCompletedObject { pub r#type : crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigExportCompletedObjectType , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 #[serde(untagged)]
-pub enum MeDetailedOnlyNotificationRecieveConfigExportCompleted {
-    List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigExportCompletedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigExportCompletedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
+pub enum MeDetailedOnlyNotificationRecieveConfigExportCompleted { List (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigExportCompletedList) , Object (crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigExportCompletedObject) , # [doc = "このバージョンのバインディングが知らない形。"] Unrecognized (:: serde_json :: Value) , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
 pub struct MeDetailedOnlyNotificationRecieveConfig { # [serde (default)] pub note : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigNote > , # [serde (default)] pub follow : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigFollow > , # [serde (default)] pub mention : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigMention > , # [serde (default)] pub reply : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigReply > , # [serde (default)] pub renote : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigRenote > , # [serde (default)] pub quote : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigQuote > , # [serde (default)] pub reaction : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigReaction > , # [serde (rename = "pollEnded" , default)] pub poll_ended : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigPollEnded > , # [serde (rename = "scheduledNotePosted" , default)] pub scheduled_note_posted : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigScheduledNotePosted > , # [serde (rename = "scheduledNotePostFailed" , default)] pub scheduled_note_post_failed : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigScheduledNotePostFailed > , # [serde (rename = "receiveFollowRequest" , default)] pub receive_follow_request : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigReceiveFollowRequest > , # [serde (rename = "followRequestAccepted" , default)] pub follow_request_accepted : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigFollowRequestAccepted > , # [serde (rename = "roleAssigned" , default)] pub role_assigned : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigRoleAssigned > , # [serde (rename = "chatRoomInvitationReceived" , default)] pub chat_room_invitation_received : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigChatRoomInvitationReceived > , # [serde (rename = "achievementEarned" , default)] pub achievement_earned : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigAchievementEarned > , # [serde (default)] pub app : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigApp > , # [serde (default)] pub test : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigTest > , # [serde (default)] pub login : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigLogin > , # [serde (rename = "createToken" , default)] pub create_token : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigCreateToken > , # [serde (rename = "exportCompleted" , default)] pub export_completed : :: std :: option :: Option < crate :: generated :: v2026_5_1 :: types :: MeDetailedOnlyNotificationRecieveConfigExportCompleted > , }
 #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]

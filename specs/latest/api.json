@@ -1,7 +1,7 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "version": "2026.12.0",
+    "version": "2026.12.1",
     "title": "Misskey API"
   },
   "externalDocs": {
@@ -20878,26 +20878,34 @@
                   },
                   "keywords": {
                     "type": "array",
+                    "maxItems": 100,
                     "items": {
                       "type": "array",
+                      "maxItems": 16,
                       "items": {
-                        "type": "string"
+                        "type": "string",
+                        "maxLength": 128
                       }
                     }
                   },
                   "excludeKeywords": {
                     "type": "array",
+                    "maxItems": 100,
                     "items": {
                       "type": "array",
+                      "maxItems": 16,
                       "items": {
-                        "type": "string"
+                        "type": "string",
+                        "maxLength": 128
                       }
                     }
                   },
                   "users": {
                     "type": "array",
+                    "maxItems": 1000,
                     "items": {
-                      "type": "string"
+                      "type": "string",
+                      "maxLength": 1024
                     }
                   },
                   "caseSensitive": {
@@ -21940,26 +21948,34 @@
                   },
                   "keywords": {
                     "type": "array",
+                    "maxItems": 100,
                     "items": {
                       "type": "array",
+                      "maxItems": 16,
                       "items": {
-                        "type": "string"
+                        "type": "string",
+                        "maxLength": 128
                       }
                     }
                   },
                   "excludeKeywords": {
                     "type": "array",
+                    "maxItems": 100,
                     "items": {
                       "type": "array",
+                      "maxItems": 16,
                       "items": {
-                        "type": "string"
+                        "type": "string",
+                        "maxLength": 128
                       }
                     }
                   },
                   "users": {
                     "type": "array",
+                    "maxItems": 1000,
                     "items": {
-                      "type": "string"
+                      "type": "string",
+                      "maxLength": 1024
                     }
                   },
                   "caseSensitive": {
@@ -24736,7 +24752,8 @@
                   "color": {
                     "type": "string",
                     "minLength": 1,
-                    "maxLength": 16
+                    "maxLength": 16,
+                    "pattern": "^#(?:[0-9a-fA-F]{3}){1,2}$"
                   },
                   "isSensitive": {
                     "type": [
@@ -27236,7 +27253,8 @@
                   "color": {
                     "type": "string",
                     "minLength": 1,
-                    "maxLength": 16
+                    "maxLength": 16,
+                    "pattern": "^#(?:[0-9a-fA-F]{3}){1,2}$"
                   },
                   "isSensitive": {
                     "type": [
@@ -39936,7 +39954,7 @@
       "post": {
         "operationId": "post___drive___files___attached-chat-messages",
         "summary": "drive/files/attached-chat-messages",
-        "description": "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *read:drive*",
+        "description": "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *read:chat*",
         "externalDocs": {
           "description": "Source code",
           "url": "https://github.com/misskey-dev/misskey/blob/develop/packages/backend/src/server/api/endpoints/drive/files/attached-chat-messages.ts"
@@ -40464,7 +40482,7 @@
       "post": {
         "operationId": "post___drive___files___create",
         "summary": "drive/files/create",
-        "description": "Upload a new drive file.\n\n**Credential required**: *Yes* / **Permission**: *write:drive*",
+        "description": "Upload a new drive file. Send a Bearer token in the Authorization header or place the `i` field before the `file` part.\n\n**Credential required**: *Yes* / **Permission**: *write:drive*",
         "externalDocs": {
           "description": "Source code",
           "url": "https://github.com/misskey-dev/misskey/blob/develop/packages/backend/src/server/api/endpoints/drive/files/create.ts"
@@ -43099,170 +43117,6 @@
                   "items": {
                     "$ref": "#/components/schemas/DriveFile"
                   }
-                }
-              }
-            }
-          },
-          "400": {
-            "description": "Client error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Error"
-                },
-                "examples": {
-                  "INVALID_PARAM": {
-                    "value": {
-                      "error": {
-                        "message": "Invalid param.",
-                        "code": "INVALID_PARAM",
-                        "id": "3d81ceae-475f-4600-b2a8-2bc116157532"
-                      }
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "401": {
-            "description": "Authentication error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Error"
-                },
-                "examples": {
-                  "CREDENTIAL_REQUIRED": {
-                    "value": {
-                      "error": {
-                        "message": "Credential required.",
-                        "code": "CREDENTIAL_REQUIRED",
-                        "id": "1384574d-a912-4b81-8601-c7b1c4085df1"
-                      }
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Error"
-                },
-                "examples": {
-                  "AUTHENTICATION_FAILED": {
-                    "value": {
-                      "error": {
-                        "message": "Authentication failed. Please ensure your token is correct.",
-                        "code": "AUTHENTICATION_FAILED",
-                        "id": "b0a7f5f8-dc2f-4171-b91f-de88ad238e14"
-                      }
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "418": {
-            "description": "I'm Ai",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Error"
-                },
-                "examples": {
-                  "I_AM_AI": {
-                    "value": {
-                      "error": {
-                        "message": "You sent a request to Ai-chan, Misskey's showgirl, instead of the server.",
-                        "code": "I_AM_AI",
-                        "id": "60c46cd1-f23a-46b1-bebe-5d2b73951a84"
-                      }
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "500": {
-            "description": "Internal server error",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "$ref": "#/components/schemas/Error"
-                },
-                "examples": {
-                  "INTERNAL_ERROR": {
-                    "value": {
-                      "error": {
-                        "message": "Internal error occurred. Please contact us if the error persists.",
-                        "code": "INTERNAL_ERROR",
-                        "id": "5d37dbcb-891e-41ca-a3d6-e690c97775ac"
-                      }
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    "/email-address/available": {
-      "post": {
-        "operationId": "post___email-address___available",
-        "summary": "email-address/available",
-        "description": "No description provided.\n\n**Credential required**: *No*",
-        "externalDocs": {
-          "description": "Source code",
-          "url": "https://github.com/misskey-dev/misskey/blob/develop/packages/backend/src/server/api/endpoints/email-address/available.ts"
-        },
-        "tags": [
-          "users"
-        ],
-        "requestBody": {
-          "required": true,
-          "content": {
-            "application/json": {
-              "schema": {
-                "type": "object",
-                "properties": {
-                  "emailAddress": {
-                    "type": "string"
-                  }
-                },
-                "required": [
-                  "emailAddress"
-                ]
-              }
-            }
-          }
-        },
-        "responses": {
-          "200": {
-            "description": "OK (with results)",
-            "content": {
-              "application/json": {
-                "schema": {
-                  "type": "object",
-                  "properties": {
-                    "available": {
-                      "type": "boolean"
-                    },
-                    "reason": {
-                      "type": [
-                        "string",
-                        "null"
-                      ]
-                    }
-                  },
-                  "required": [
-                    "available",
-                    "reason"
-                  ]
                 }
               }
             }
@@ -68412,7 +68266,7 @@
       "post": {
         "operationId": "post___notes___drafts___create",
         "summary": "notes/drafts/create",
-        "description": "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:account*",
+        "description": "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:notes*",
         "externalDocs": {
           "description": "Source code",
           "url": "https://github.com/misskey-dev/misskey/blob/develop/packages/backend/src/server/api/endpoints/notes/drafts/create.ts"
@@ -68898,7 +68752,7 @@
       "post": {
         "operationId": "post___notes___drafts___delete",
         "summary": "notes/drafts/delete",
-        "description": "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:account*",
+        "description": "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:notes*",
         "externalDocs": {
           "description": "Source code",
           "url": "https://github.com/misskey-dev/misskey/blob/develop/packages/backend/src/server/api/endpoints/notes/drafts/delete.ts"
@@ -69241,7 +69095,7 @@
       "post": {
         "operationId": "post___notes___drafts___update",
         "summary": "notes/drafts/update",
-        "description": "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:account*",
+        "description": "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *write:notes*",
         "externalDocs": {
           "description": "Source code",
           "url": "https://github.com/misskey-dev/misskey/blob/develop/packages/backend/src/server/api/endpoints/notes/drafts/update.ts"
@@ -80978,6 +80832,27 @@
               }
             }
           },
+          "429": {
+            "description": "Too many requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                },
+                "examples": {
+                  "RATE_LIMIT_EXCEEDED": {
+                    "value": {
+                      "error": {
+                        "message": "Rate limit exceeded. Please try again later.",
+                        "code": "RATE_LIMIT_EXCEEDED",
+                        "id": "d5826d14-3982-4d2e-8011-b9e9f02499ef"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
           "500": {
             "description": "Internal server error",
             "content": {
@@ -87705,6 +87580,7 @@
                           "userIds": {
                             "type": "array",
                             "uniqueItems": true,
+                            "maxItems": 100,
                             "items": {
                               "type": "string",
                               "format": "misskey:id"
@@ -87791,6 +87667,15 @@
                         "code": "NO_SUCH_USER",
                         "id": "4362f8dc-731f-4ad8-a694-be5a88922a24",
                         "httpStatusCode": 404
+                      }
+                    }
+                  },
+                  "TOO_MANY_USER_IDS": {
+                    "value": {
+                      "error": {
+                        "message": "Too many userIds.",
+                        "code": "TOO_MANY_USER_IDS",
+                        "id": "3c2b5348-2d79-4fc9-b7fa-0ea4d3325ab3"
                       }
                     }
                   },

@@ -3712,7 +3712,7 @@ pub mod show {
     pub struct Request {
         #[serde(rename = "userId", default, skip_serializing_if = "Option::is_none")]
         pub user_id: ::std::option::Option<::std::string::String>,
-        #[doc = "要素は重複させない。"]
+        #[doc = "要素数は 100 以下。要素は重複させない。"]
         #[serde(rename = "userIds", default, skip_serializing_if = "Option::is_none")]
         pub user_ids: ::std::option::Option<::std::vec::Vec<::std::string::String>>,
         #[serde(default, skip_serializing_if = "Option::is_none")]
@@ -3765,7 +3765,7 @@ pub mod show {
             self.user_id = value.map(|value| value.into());
             self
         }
-        #[doc = "要素は重複させない。"]
+        #[doc = "要素数は 100 以下。要素は重複させない。"]
         pub fn user_ids(
             self,
             value: impl ::std::convert::Into<::std::vec::Vec<::std::string::String>>,

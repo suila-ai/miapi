@@ -315,7 +315,7 @@ pub mod files {
     #[doc = "`drive/files/attached-chat-messages`"]
     pub mod attached_chat_messages {
         #[doc = "`drive/files/attached-chat-messages`"]
-        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *read:drive*"]
+        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *read:chat*"]
         #[derive(Debug, Clone, PartialEq, Default, serde :: Serialize, serde :: Deserialize)]
         pub struct Request {
             #[serde(rename = "sinceId", default, skip_serializing_if = "Option::is_none")]
@@ -341,7 +341,7 @@ pub mod files {
         }
         pub type Response = ::std::vec::Vec<crate::generated::latest::types::ChatMessage>;
         #[doc = "`drive/files/attached-chat-messages` のビルダー。"]
-        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *read:drive*"]
+        #[doc = "No description provided.\n\n**Credential required**: *Yes* / **Permission**: *read:chat*"]
         #[doc = "必須パラメータ（型状態のスロットの順）: `file_id`。すべて設定すると、呼び出しを await できる。"]
         #[must_use = "builders do nothing unless you `.await` them"]
         pub struct Call<'a, S = (crate::builder::Unset,)> {
@@ -671,7 +671,7 @@ pub mod files {
     #[doc = "`drive/files/create`"]
     pub mod create {
         #[doc = "`drive/files/create`"]
-        #[doc = "Upload a new drive file.\n\n**Credential required**: *Yes* / **Permission**: *write:drive*"]
+        #[doc = "Upload a new drive file. Send a Bearer token in the Authorization header or place the `i` field before the `file` part.\n\n**Credential required**: *Yes* / **Permission**: *write:drive*"]
         #[derive(Debug, Clone, PartialEq, serde :: Serialize, serde :: Deserialize)]
         pub struct Request {
             #[serde(
@@ -721,7 +721,7 @@ pub mod files {
         }
         pub type Response = crate::generated::latest::types::DriveFile;
         #[doc = "`drive/files/create` のビルダー。"]
-        #[doc = "Upload a new drive file.\n\n**Credential required**: *Yes* / **Permission**: *write:drive*"]
+        #[doc = "Upload a new drive file. Send a Bearer token in the Authorization header or place the `i` field before the `file` part.\n\n**Credential required**: *Yes* / **Permission**: *write:drive*"]
         #[doc = "必須パラメータ（型状態のスロットの順）: `file`。すべて設定すると、呼び出しを await できる。"]
         #[must_use = "builders do nothing unless you `.await` them"]
         pub struct Call<'a, S = (crate::builder::Unset,)> {
